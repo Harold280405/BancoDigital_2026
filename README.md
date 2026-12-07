@@ -21,34 +21,28 @@ El proyecto simula un caso real del sector bancario, desde la creación y depura
 - Conexión y manipulación de bases de datos MongoDB.
 - Visualización de datos usando Matplotlib.
 
-## 🗂️ Estructura del Proyecto
+## 📁 Estructura del Proyecto
 
-bash
-BanacoDigital_2026/
-│
+```text
+BancoDigital_2026/
 ├── data/
-│   └── bancos.csv
+│   ├── bancos.csv
 │   └── base.csv
-│
 ├── database/
 │   └── bancos_clean.csv
-│
 ├── docs/
-│   └── cuentas_por_tipo.png
-│   └── distribucion_saldos.png
+│   ├── cuentas_por_tipo.png
+│   ├── distribucion_saldos.png
 │   └── promedio_saldo_sucursal.png
-│
 ├── scripts/
-│   └── 1_Create_files.ipynb
-│   └── 2_Create_base_files.ipynb
-│   └── 3_Random_data_banco.ipynb
-│   └── 4_ETL_bank.ipynb
-│   └── 5_Integrated_NoSQL.ipynb
-│   └── 6_Visualization_report.ipynb
-│
-├── main.ipynb
-├── README.md
-
+│   ├── 1_Create_files.ipynb
+│   ├── 2_Create_base_files.ipynb
+│   ├── 3_Random_data_banco.ipynb
+│   ├── 4_ETL_bank.ipynb
+│   ├── 5_Integrated_NoSQL.ipynb
+│   ├── 6_Visualization_report.ipynb
+│   └── main.ipynb
+└── README.md
 
 ## 🧰 Requisitos
 
