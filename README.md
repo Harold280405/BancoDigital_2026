@@ -43,6 +43,7 @@ BancoDigital_2026/
 │   ├── 6_Visualization_report.ipynb
 │   └── main.ipynb
 └── README.md
+```
 
 ## 🧰 Requisitos
 
